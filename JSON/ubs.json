@@ -1,0 +1,365 @@
+[
+  {
+    "CNES": 2059282,
+    "NOME": "CASA DO DIABETICO",
+    "LOGRADOURO": "DIONIZIO FACIOLI",
+    "NUMERO": "1148",
+    "BAIRRO": "CENTRO",
+    "IMAGEM_URL": "../IMG/casa do diabetico.png",
+    "SERVICOS": [
+      "Atendimento Multidisciplinar Especializado (Endocrinologia, Nutrição, Psicologia)",
+      "Educação em Diabetes e Autocuidado",
+      "Monitoramento Glicêmico e Dispensação de Insulina/Insumos",
+      "Prevenção de Complicações (Pé Diabético)",
+      "Orientações Nutricionais"
+    ]
+  },
+  {
+    "CNES": 2705885,
+    "NOME": "CENTRO DE SAUDE I FRANCA",
+    "LOGRADOURO": "RUA OUVIDOR FREIRE",
+    "NUMERO": "2109",
+    "BAIRRO": "CENTRO",
+    "IMAGEM_URL": "../IMG/centro de saude.png",
+    "SERVICOS": [
+      "Atendimento Médico Centralizado",
+      "Referência em Programas de Saúde Específicos",
+      "Vacinação Central",
+      "Coleta de Exames Laboratoriais",
+      "Orientação e Encaminhamento para Especialidades"
+    ]
+  },
+  {
+    "CNES": 2087685,
+    "NOME": "NUCLEO SAUDE FAMILIA ESMERALDA",
+    "LOGRADOURO": "RUA ANTONIO ALBINO SILVA",
+    "NUMERO": "160",
+    "BAIRRO": "JARDIM ESMERALDA",
+    "IMAGEM_URL": "../IMG/ubs esmeralda.png",
+    "SERVICOS": [
+      "Assistência Integral à Família",
+      "Prevenção de Doenças",
+      "Consultas Médicas de Rotina",
+      "Atividade em Grupos Comunitários"
+    ]
+  },
+  {
+    "CNES": 2044536,
+    "NOME": "NUCLEO DE SAUDE DA FAMILIA PALMA",
+    "LOGRADOURO": "AV LEILA SCARABUCCI GUIMARAES",
+    "NUMERO": "2840",
+    "BAIRRO": "JD PALMA",
+    "IMAGEM_URL": "../IMG/palma.png",
+    "SERVICOS": [
+      "Estratégia de Saúde da Família (ESF)",
+      "Acompanhamento de Gestantes e Bebês",
+      "Visitas Domiciliares Programadas",
+      "Educação em Saúde na Comunidade",
+      "Procedimentos de Enfermagem"
+    ]
+  },
+  {
+    "CNES": 6612784,
+    "NOME": "PENITENCIARIA DE FRANCA",
+    "LOGRADOURO": "SIDNEY ROMEU DE ANDRADE",
+    "NUMERO": "s/n",
+    "BAIRRO": "CITY PETROPOLIS",
+    "IMAGEM_URL": "../IMG/penitenciaria.png",
+    "SERVICOS": [
+      "Atendimento de Saúde à População Privada de Liberdade",
+      "Triagem Médica e de Enfermagem",
+      "Saúde Mental e Atenção Primária no Sistema Prisional",
+      "Testagem de Doenças Infectocontagiosas"
+    ]
+  },
+  {
+    "CNES": 2049112,
+    "NOME": "UBS AEROPORTO I",
+    "LOGRADOURO": "CYRO EDUARDO ROSA FALEIROS",
+    "NUMERO": "600",
+    "BAIRRO": "AEROPORTO I",
+    "IMAGEM_URL": "../IMG/ubs aero 1.png",
+    "SERVICOS": [
+      "Atendimento Médico (Clínico e Especialidades Básicas)",
+      "Odontologia",
+      "Sala de Vacinas",
+      "Curativos e Inalação",
+      "Farmácia Interna",
+      "Coleta de Exames"
+    ]
+  },
+  {
+    "CNES": 2049104,
+    "NOME": "UBS AEROPORTO III",
+    "LOGRADOURO": "RUA DENIZAR TREVIZANI",
+    "NUMERO": "s/n",
+    "BAIRRO": "JAD AEROPORTO III",
+    "IMAGEM_URL": "../IMG/ubs aero 3.png",
+    "SERVICOS": [
+      "Consultas Médicas e de Enfermagem",
+      "Atendimento Odontológico",
+      "Aplicação de Vacinas",
+      "Procedimentos Ambulatoriais",
+      "Acompanhamento de Hipertensos e Diabéticos"
+    ]
+  },
+  {
+    "CNES": 2061600,
+    "NOME": "UBS ANGELA ROSA FRANCA SP",
+    "LOGRADOURO": "RUA ANGELA ROSA SCARABUCCI",
+    "NUMERO": "2691",
+    "BAIRRO": "JD ANGELA ROSA",
+    "IMAGEM_URL": "../IMG/ubs angela rosa.png",
+    "SERVICOS": [
+      "Consultas Médicas e de Enfermagem",
+      "Atendimento Odontológico",
+      "Imunização (Vacinas de Calendário)",
+      "Prevenção e Diagnóstico Precoce"
+    ]
+  },
+  {
+    "CNES": 2061589,
+    "NOME": "UBS BRASILANDIA FRANCA SP",
+    "LOGRADOURO": "RUA PORTO VELHO",
+    "NUMERO": "1871",
+    "BAIRRO": "BRASILANDIA",
+    "IMAGEM_URL": "../IMG/ubs brasilandia.png",
+    "SERVICOS": [
+      "Assistência Médica e de Enfermagem",
+      "Tratamento Odontológico",
+      "Imunização",
+      "Acompanhamento de Grupos de Risco",
+      "Curativos e Procedimentos"
+    ]
+  },
+  {
+    "CNES": 2051796,
+    "NOME": "UBS ESF CITY PETROPOLIS",
+    "LOGRADOURO": "RUA JOSE GIANESELLA",
+    "NUMERO": "750",
+    "BAIRRO": "CITY PETROPOLIS",
+    "IMAGEM_URL": "../IMG/ubs city p.png",
+    "SERVICOS": [
+      "Visitas Domiciliares (Agentes Comunitários de Saúde)",
+      "Consultas de Enfermagem e Médica",
+      "Saúde da Família e Equipe Multidisciplinar",
+      "Saúde Bucal",
+      "Prevenção de Câncer de Colo de Útero (Papanicolau)",
+      "Planejamento Familiar",
+      "Imunização (Vacinas)"
+    ]
+  },
+  {
+    "CNES": 2049074,
+    "NOME": "UBS ESTACAO",
+    "LOGRADOURO": "SANTOS DUMONT",
+    "NUMERO": "288",
+    "BAIRRO": "ESTACAO",
+    "IMAGEM_URL": "../IMG/ubs estacao.png",
+    "SERVICOS": [
+      "Consultas Médicas (Clínica Geral, Ginecologia, Pediatria)",
+      "Atendimento Odontológico",
+      "Vacinação",
+      "Curativos e Injeções",
+      "Coleta de Exames Laboratoriais",
+      "Distribuição de Medicamentos Básicos",
+      "Acompanhamento de Pré-natal e Puericultura",
+      "Programas de Hipertensão e Diabetes"
+    ]
+  },
+  {
+    "CNES": 2049082,
+    "NOME": "UBS GUANABARA",
+    "LOGRADOURO": "RUA JAMIL ABDALLA",
+    "NUMERO": "351",
+    "BAIRRO": "JAD GUANABARA",
+    "IMAGEM_URL": "../IMG/ubs guanabara.png",
+    "SERVICOS": [
+      "Atendimento Médico e de Enfermagem",
+      "Odontologia",
+      "Distribuição de Preservativos e Contraceptivos",
+      "Teste Rápido (HIV, Sífilis, Hepatites)",
+      "Nebulização",
+      "Vacinação de Rotina e Campanhas"
+    ]
+  },
+  {
+    "CNES": 2054671,
+    "NOME": "UBS DISTRITAL HORTO MIRAMONTES FRANCA SP",
+    "LOGRADOURO": "RUA LUIZ BELCHIOR",
+    "NUMERO": "1040",
+    "BAIRRO": "HORTO",
+    "IMAGEM_URL": "../IMG/ubs horto.png",
+    "SERVICOS": [
+      "Atendimento Regionalizado (UBS Distrital)",
+      "Urgências de Baixa Complexidade no horário de funcionamento",
+      "Consultas em Especialidades Básicas",
+      "Vacinação",
+      "Odontologia"
+    ]
+  },
+  {
+    "CNES": 2035871,
+    "NOME": "UBS LEPORACE",
+    "LOGRADOURO": "NORBERTO BASSALO",
+    "NUMERO": "820",
+    "BAIRRO": "VICENTE LEPORACE",
+    "IMAGEM_URL": "../IMG/ubs leporace.png",
+    "SERVICOS": [
+      "Consultas Médicas em diversas áreas",
+      "Serviço de Odontologia completo",
+      "Farmácia Básica Municipal",
+      "Sala de Curativos e Procedimentos Básicos",
+      "Imunização",
+      "Coleta de Preventivo"
+    ]
+  },
+  {
+    "CNES": 2064146,
+    "NOME": "UBS ESF JD LUIZA",
+    "LOGRADOURO": "AV NELSON JAPAULO",
+    "NUMERO": "1731",
+    "BAIRRO": "JD LUIZA",
+    "IMAGEM_URL": "../IMG/ubs luiza.png",
+    "SERVICOS": [
+      "Equipe Multidisciplinar de Saúde da Família",
+      "Integração com alunos de Medicina (Unifran)",
+      "Atendimento Médico aos Moradores da Região",
+      "Saúde Bucal",
+      "Visitas Domiciliares e Promoção da Saúde"
+    ]
+  },
+  {
+    "CNES": 2053950,
+    "NOME": "UBS ESF PAINEIRAS",
+    "LOGRADOURO": "MARIA APARECIDA VERISSIMO PEREIRA",
+    "NUMERO": "18",
+    "BAIRRO": "JD PAINEIRAS",
+    "IMAGEM_URL": "../IMG/ubs paineiras.png",
+    "SERVICOS": [
+      "Atendimento Especializado em Saúde da Família",
+      "Promoção à Saúde e Prevenção de Doenças",
+      "Atendimento Médico, de Enfermagem e Odontológico",
+      "Grupos de Apoio (Tabagismo, Gestantes)",
+      "Vacinação"
+    ]
+  },
+  {
+    "CNES": 4564103,
+    "NOME": "UBS JARDIM PARATY",
+    "LOGRADOURO": "ARTHUR DA COSTA E SILVA",
+    "NUMERO": "s/n",
+    "BAIRRO": "CH OCTAVIO CILURZO",
+    "IMAGEM_URL": "../IMG/ubs paraty.png",
+    "SERVICOS": [
+      "Consultas Médicas Básicas",
+      "Serviços de Enfermagem",
+      "Vacinação",
+      "Acompanhamento de Saúde Local"
+    ]
+  },
+  {
+    "CNES": 2049139,
+    "NOME": "UBS PAULISTA",
+    "LOGRADOURO": "RUA LUIZ GAMA",
+    "NUMERO": "1880",
+    "BAIRRO": "JAD PAULISTA",
+    "IMAGEM_URL": "../IMG/ubs paulista.png",
+    "SERVICOS": [
+      "Consultas Médicas",
+      "Atendimento Odontológico",
+      "Serviços de Enfermagem",
+      "Vacinação",
+      "Distribuição de Medicamentos de Uso Contínuo"
+    ]
+  },
+  {
+    "CNES": 2706008,
+    "NOME": "UBS PAULISTANO FRANCA SP",
+    "LOGRADOURO": "RUA GILBERTO DE AGUILAR",
+    "NUMERO": "790",
+    "BAIRRO": "PAULISTANO",
+    "IMAGEM_URL": "../IMG/ubs paulistano.png",
+    "SERVICOS": [
+      "Consultas em Especialidades Básicas",
+      "Atendimento Odontológico",
+      "Sala de Vacinas",
+      "Procedimentos de Enfermagem (Curativos, Retirada de Pontos)",
+      "Acompanhamento de Doenças Crônicas",
+      "Ações de Vigilância em Saúde"
+    ]
+  },
+  {
+    "CNES": 2061619,
+    "NOME": "UBS PLANALTO FRANCA SP",
+    "LOGRADOURO": "RUA OFELIA SOARES RUSSO",
+    "NUMERO": "1140",
+    "BAIRRO": "JAD PLANALTO",
+    "IMAGEM_URL": "../IMG/ubs planalto.png",
+    "SERVICOS": [
+      "Atendimento Médico e Ambulatorial",
+      "Saúde Bucal",
+      "Vacinação",
+      "Distribuição de Remédios",
+      "Acompanhamento Familiar"
+    ]
+  },
+  {
+    "CNES": 2072904,
+    "NOME": "UBS PROGRESSO FRANCA SP",
+    "LOGRADOURO": "RUA HERCILIO BATISTA DE AVELAR",
+    "NUMERO": "1211",
+    "BAIRRO": "PRQ PROGRESSO",
+    "IMAGEM_URL": "../IMG/ubs progresso.png",
+    "SERVICOS": [
+      "Consultas de Clínica Médica",
+      "Ginecologia e Pediatria",
+      "Atendimento Odontológico",
+      "Procedimentos de Enfermagem",
+      "Vacinação"
+    ]
+  },
+  {
+    "CNES": 9647198,
+    "NOME": "UBS SANTA CLARA",
+    "LOGRADOURO": "RUA ELECIO ODILON DE PAULA",
+    "NUMERO": "1025",
+    "BAIRRO": "SANTA CLARA",
+    "IMAGEM_URL": "../IMG/ubs santa clara.png",
+    "SERVICOS": [
+      "Atendimento Básico de Saúde",
+      "Saúde da Família",
+      "Imunização",
+      "Procedimentos de Enfermagem"
+    ]
+  },
+  {
+    "CNES": 2061597,
+    "NOME": "UBS SANTA TERESINHA FRANCA SP",
+    "LOGRADOURO": "RUA FREI AGOSTINHO DA PIEDADE",
+    "NUMERO": "500",
+    "BAIRRO": "SANTA TERESINHA",
+    "IMAGEM_URL": "../IMG/ubs santa terezinha.png",
+    "SERVICOS": [
+      "Atendimento Clínico Geral e Pediatria",
+      "Assistência Odontológica",
+      "Sala de Vacinas",
+      "Ações de Promoção da Saúde Local"
+    ]
+  },
+  {
+    "CNES": 2049090,
+    "NOME": "UBS SAO SEBASTIAO",
+    "LOGRADOURO": "RUA AMELIO BORGES CAMPOS",
+    "NUMERO": "603",
+    "BAIRRO": "VIL SAO SEBASTIAO",
+    "IMAGEM_URL": "../IMG/ubs sao sebastiao.png",
+    "SERVICOS": [
+      "Clínica Médica e Pediatria",
+      "Atendimento de Ginecologia e Obstetrícia",
+      "Odontologia",
+      "Sala de Vacinação",
+      "Entrega de Medicamentos"
+    ]
+  }
+]

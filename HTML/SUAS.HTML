@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOS Socorro SUAS</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="../CSS/STYLE.CSS" rel="stylesheet">
+  <style>
+    /* ── Sobreposições SUAS (verde) ── */
+    body {
+
+      background:
+        radial-gradient(circle at top left, rgba(52, 168, 90, 0.10), transparent 32%),
+        linear-gradient(180deg, #f2fbf4 0%, #e6f4ea 100%);
+    }
+
+    .header[data-page="suas"] {
+      background: #d4eedd;
+      border-bottom-color: rgba(30, 122, 62, 0.20);
+    }
+
+
+    .suas-main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 24px 56px;
+    }
+
+
+    .suas-section {
+      margin-bottom: 40px;
+    }
+
+    .suas-section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.2rem, 2.2vw, 1.7rem);
+      font-weight: 700;
+      color: var(--suas-800);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--suas-100);
+    }
+
+    .suas-section-note {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 18px;
+    }
+
+
+    .suas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+
+    .suas-card {
+      background: #ffffff;
+      border: 1px solid var(--suas-100);
+      border-radius: var(--radius-md);
+      box-shadow: 0 1px 4px rgba(30, 122, 62, 0.07), 0 6px 18px rgba(30, 122, 62, 0.06);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .suas-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 2px 8px rgba(30, 122, 62, 0.10), 0 12px 28px rgba(30, 122, 62, 0.10);
+      border-color: var(--suas-200);
+    }
+
+    .suas-card-body {
+      padding: 22px 22px 18px;
+      flex: 1;
+    }
+
+    .suas-card h3 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--suas-800);
+      margin: 0 0 10px;
+      line-height: 1.35;
+    }
+
+    .suas-card .description {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin: 0 0 14px;
+    }
+
+
+    .contact-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .contact-item {
+      display: grid;
+      grid-template-columns: 20px 1fr;
+      gap: 9px;
+      align-items: start;
+      font-size: 0.88rem;
+      color: var(--text-mid);
+      line-height: 1.55;
+    }
+
+    .contact-item strong {
+      color: var(--text-dark);
+      font-weight: 700;
+    }
+
+    .contact-item svg {
+      width: 16px;
+      height: 16px;
+      margin-top: 2px;
+      flex: none;
+      color: var(--suas-600);
+      stroke: var(--suas-600);
+    }
+
+    @media (max-width: 600px) {
+      .suas-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .suas-main {
+        padding: 20px 14px 40px;
+      }
+    }
+  </style>
+</head>
+
+<body class="page-suas">
+  <page-suas>
+
+    <header class="header" id="header" data-page="suas">
+      <a href="INDEX.HTML">
+        <img class="header__logo" id="logo-img" src="../logos/logo_suas_sem_fundo.png" alt="SOS Socorro SUAS">
+      </a>
+      <nav class="header__nav">
+        <a href="./INDEX.HTML" class="btn-nav btn-nav--inicio">Início</a>
+        <a href="./UBS.HTML" class="btn-nav btn-nav--sus">SUS</a>
+        <a href="./SUAS.HTML" class="btn-nav btn-nav--suas active">SUAS</a>
+      </nav>
+    </header>
+
+    <!-- ══ CONTEÚDO SUAS ══ -->
+    <div class="suas-main">
+
+
+      <div class="suas-section">
+        <h2 class="suas-section-title">Acolhimento e Proteção à Criança e Adolescente</h2>
+        <p class="suas-section-note">Serviços voltados à proteção integral, acolhimento temporário e garantia de
+          direitos.</p>
+        <div class="suas-grid">
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Equipe Técnica — Serviço de Acolhimento Institucional (Abrigo)</h3>
+              <p class="description">Acolhimento provisório para crianças e adolescentes afastados do convívio familiar
+                por medida de proteção. Visitas exigem agendamento prévio conforme orientações judiciais.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Tel / WhatsApp:</strong> (16) 98997-0003</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Equipe Técnica — Serviço de Acolhimento Institucional (Casas Lares)</h3>
+              <p class="description">Modelo residencial onde um cuidador oferece ambiente próximo à rotina familiar.
+                Contato para visitas segue rito judicial.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Tel / WhatsApp:</strong> (16) 99696-0002</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>1º Conselho Tutelar (Centro, Leste e Sul)</h3>
+              <p class="description">Órgão autônomo que zela pelo cumprimento dos direitos da criança e do adolescente,
+                intervindo em situações de ameaça ou violação.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3701-9677 / 3721-4894 | Plantão: (16) 99965-1201</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Dr. Júlio Cardoso, 1595 – Centro</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>2º Conselho Tutelar (Norte e Oeste)</h3>
+              <p class="description">Zela pelos direitos de crianças e adolescentes nas regiões Norte e Oeste, agindo
+                sempre que houver omissão ou violação.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3703-0295</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. João Batista Borges, 651 – Jd. Milena</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+
+      <div class="suas-section">
+        <h2 class="suas-section-title">Assistência Jurídica e Direitos</h2>
+        <p class="suas-section-note">Atendimento e orientação para acesso à justiça e defesa de direitos fundamentais.
+        </p>
+        <div class="suas-grid">
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Defensoria Pública</h3>
+              <p class="description">Assistência jurídica gratuita e integral às pessoas sem recursos financeiros para
+                contratar advogado.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> 0800-773-4340</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Presidente Vargas, 299 – Cidade Nova</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Promotoria de Justiça</h3>
+              <p class="description">Defesa da ordem jurídica e dos interesses sociais, fiscalizando as leis e
+                protegendo grupos vulneráveis.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3724-4010 / 3720-1851 / 3721-1978</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Presidente Vargas, 2350 – Recanto Itambé</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>UNESP – Centro Jurídico Social</h3>
+              <p class="description">Orientação e assistência jurídica gratuita à comunidade, unindo aprendizado
+                acadêmico ao serviço social.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3706-8900 / 8907</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Eufrásia Monteiro Petráglia, 900 – Jd. Antonio Petraglia</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>FDF – Centro Jurídico Social</h3>
+              <p class="description">Assistência jurídica da Faculdade de Direito de Franca para população de baixa
+                renda.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3713-4000</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Major Nicácio, 2377 – Bairro São José</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+
+      <div class="suas-section">
+        <h2 class="suas-section-title">Assistência Social Especializada</h2>
+        <p class="suas-section-note">Serviços especializados para famílias e indivíduos com direitos violados ou em
+          vulnerabilidade.</p>
+        <div class="suas-grid">
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CREAS 1 (Centro, Leste e Sul)</h3>
+              <p class="description">Atende famílias com direitos violados — violência doméstica, abuso sexual,
+                negligência ou trabalho infantil.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3723-9394 / 3702-4965 / 99680-1059</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Santos Pereira, 129 – Cidade Nova</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CREAS 2 (Norte e Oeste)</h3>
+              <p class="description">Acompanhamento psicossocial de vítimas e famílias nas regiões Norte e Oeste da
+                cidade.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3724-1639 / 3706-5123 / 99740-5663</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Simpliciano Pombo, 169 – Vila Santos Dumont</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Programa de Proteção Social Assistida (PPSA)</h3>
+              <p class="description">Fortalece vínculos familiares e comunitários para evitar o rompimento dos laços
+                sociais.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 99650-0887</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Santa Catarina, 802 – Jardim Bethânia</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="suas-section">
+        <h2 class="suas-section-title">Assistência Social Básica</h2>
+        <p class="suas-section-note">Porta de entrada da Assistência Social — acesso ao Bolsa Família, cestas básicas e
+          orientação para superação de dificuldades.</p>
+        <div class="suas-grid">
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CRAS Centro</h3>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Contato:</strong> (16) 3721-0209 / 3721-4952 | WhatsApp: (16) 99710-9268</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Chico Júlio, 2726</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CRAS Leste</h3>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Contato:</strong> (16) 3711-9314</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Ismael Alonso e Alonso, 4731</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CRAS Norte</h3>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Contato:</strong> (16) 3704-8515 | WhatsApp: (16) 99714-2489</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Ilton Barbosa da Silva, 746</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CRAS Oeste</h3>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>WhatsApp:</strong> (16) 99680-8360</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Joaquim Spereta, 281</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CRAS Sul</h3>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Contato:</strong> (16) 3701-7109 | WhatsApp: (16) 99642-5067</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CRAS Nordeste</h3>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Contato:</strong> (16) 3706-6504 / 3706-6505</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Dr. William Azzuz, 5999</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Cadastro Único</h3>
+              <p class="description">Registro de famílias de baixa renda para participar de programas sociais do Governo
+                Federal e Estadual.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3711-9340 / 99978-7320</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Tiradentes, 1517 – Centro</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+
+      <div class="suas-section">
+        <h2 class="suas-section-title">Proteção à Mulher</h2>
+        <p class="suas-section-note">Canais especializados para atendimento, denúncia e monitoramento de medidas
+          protetivas.</p>
+        <div class="suas-grid">
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Delegacia de Defesa da Mulher</h3>
+              <p class="description">Unidade policial especializada em crimes contra mulheres, crianças e adolescentes,
+                com atendimento humanizado.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3724-2649</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Voluntários da Franca, 2557 – São José</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Patrulha Maria da Penha / Canais de Denúncia</h3>
+              <p class="description">Recebimento de denúncias de violência doméstica e monitoramento de medidas
+                protetivas de urgência.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Central da Mulher:</strong> 180 &nbsp;|&nbsp; <strong>Direitos Humanos:</strong> Disque
+                    100</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+
+      <div class="suas-section">
+        <h2 class="suas-section-title">Saúde Mental (CAPS)</h2>
+        <p class="suas-section-note">Atendimento psicossocial especializado para sofrimento mental e uso de substâncias.
+        </p>
+        <div class="suas-grid">
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CAPS AD III – Renascer</h3>
+              <p class="description">Tratamento especializado para transtornos decorrentes do uso de substâncias
+                psicoativas.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3703-7780</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Cavallieiro Petraglia, 81 – Vila Santos Dumont</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>CAPS III – Florescer</h3>
+              <p class="description">Atendimento a transtornos mentais graves com acompanhamento multidisciplinar e
+                suporte em crises.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3707-1785</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. da Concordia, 4881 – Parque dos Pinhais</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="suas-section">
+        <h2 class="suas-section-title">População em Situação de Rua</h2>
+        <p class="suas-section-note">Serviços de abordagem, acolhimento e apoio para reconstrução de vínculos e
+          autonomia.</p>
+        <div class="suas-grid">
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Equipe de Abordagem Social</h3>
+              <p class="description">Equipe itinerante que realiza contato com pessoas em situação de rua e as encaminha
+                para a rede de proteção.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3704-6086 / 99965-6571</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Centro POP</h3>
+              <p class="description">Centro de referência com espaço para higiene, lavagem de roupas, alimentação e
+                atendimento técnico.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>WhatsApp:</strong> (16) 99603-3456</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> R. Cel. Tamarindo, 2851 – Estação</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Casa de Passagem</h3>
+              <p class="description">Acolhimento imediato com pernoite, alimentação e condições básicas de higiene.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 4101-5105</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Dr. Alvaro Azzuz, 5460 – Campo Belo</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="suas-card">
+            <div class="suas-card-body">
+              <h3>Abrigo Provisório</h3>
+              <p class="description">Acolhimento temporário para indivíduos em situação de desabrigo com necessidade de
+                proteção imediata.</p>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.1 5.18 2 2 0 0 1 5.09 3h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.6 2.6a2 2 0 0 1-.45 2.11L9 10.68a16 16 0 0 0 4.32 4.32l1.25-1.24a2 2 0 0 1 2.11-.45c.84.28 1.71.48 2.6.6A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                  <div><strong>Telefone:</strong> (16) 3703-0666</div>
+                </div>
+                <div class="contact-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                    <path d="M12 21s6-4.35 6-10a6 6 0 0 0-12 0c0 5.65 6 10 6 10Z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                  <div><strong>Endereço:</strong> Av. Dom Pedro I, 5549 – Parque Moema</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+    <script src="../JS/script.js"></script>
+  </page-suas>
+</body>
+
+</html>

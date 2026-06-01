@@ -1,0 +1,119 @@
+════════════════════════════════════════════════════════════════════════════════
+INSTRUÇÕES PARA ADICIONAR IMAGENS À PÁGINA HOME
+════════════════════════════════════════════════════════════════════════════════
+
+A página home foi criada com espaços preparados para as imagens dos serviços. 
+Siga os passos abaixo para adicionar suas imagens:
+
+────────────────────────────────────────────────────────────────────────────────
+1. PREPARAR AS IMAGENS
+────────────────────────────────────────────────────────────────────────────────
+
+Você precisa de 5 imagens:
+
+    1. Psicoterapia - Assistência Terapêutica com Profissional Psicológa
+    2. Vacinação - Enfermeira Aplicando Vacina
+    3. Farmácia - Atendente Entregando Medicamento Gratuito
+    4. Odontologia - Dentista Atendendo
+    5. Fisioterapia - Fisioterapeuta Atendendo Paciente
+
+As imagens podem ser em formatos: JPG, PNG, WebP
+Tamanho recomendado: 300x200px a 600x400px (proporção 3:2)
+
+────────────────────────────────────────────────────────────────────────────────
+2. CRIAR UMA PASTA PARA AS IMAGENS DOS SERVIÇOS
+────────────────────────────────────────────────────────────────────────────────
+
+Crie uma nova pasta chamada "servicos" dentro do diretório "logos":
+
+    C:\Users\Rafa\Desktop\0\PI_FINAL_1\PI_FINAL\logos\servicos\
+
+Mova as 5 imagens para esta pasta.
+
+────────────────────────────────────────────────────────────────────────────────
+3. ADICIONAR AS IMAGENS NO HTML
+────────────────────────────────────────────────────────────────────────────────
+
+Abra o arquivo INDEX.HTML e localize a seção "CARROSSEL DE SERVIÇOS" 
+(procure por "<!-- CARROSSEL DE SERVIÇOS -->").
+
+Encontre os elementos <img> com src vazio e adicione os caminhos:
+
+Linha 1 - Psicoterapia:
+    <img src="../logos/servicos/psicoterapia.png" 
+         alt="Psicoterapia - Assistência Terapêutica com Profissional Psicológa" 
+         class="carousel-img">
+
+Linha 2 - Vacinação:
+    <img src="../logos/servicos/vacinacao.png" 
+         alt="Vacinação - Enfermeira Aplicando Vacina" 
+         class="carousel-img">
+
+Linha 3 - Farmácia:
+    <img src="../logos/servicos/farmacia.png" 
+         alt="Farmácia - Atendente Entregando Medicamento Gratuito" 
+         class="carousel-img">
+
+Linha 4 - Odontologia:
+    <img src="../logos/servicos/odontologia.png" 
+         alt="Odontologia - Dentista Atendendo" 
+         class="carousel-img">
+
+Linha 5 - Fisioterapia:
+    <img src="../logos/servicos/fisioterapia.png" 
+         alt="Fisioterapia - Fisioterapeuta Atendendo Paciente" 
+         class="carousel-img">
+
+════════════════════════════════════════════════════════════════════════════════
+ESTRUTURA FINAL ESPERADA:
+════════════════════════════════════════════════════════════════════════════════
+
+C:\Users\Rafa\Desktop\0\PI_FINAL_1\PI_FINAL\
+├── HTML\
+│   ├── INDEX.HTML
+│   ├── SUS.HTML
+│   └── SUAS.HTML
+├── CSS\
+│   └── STYLE.CSS
+├── JS\
+│   └── script.js
+└── logos\
+    ├── logo suas6.png
+    ├── logo sus6.png
+    └── servicos\
+        ├── psicoterapia.png
+        ├── vacinacao.png
+        ├── farmacia.png
+        ├── odontologia.png
+        └── fisioterapia.png
+
+════════════════════════════════════════════════════════════════════════════════
+FUNCIONALIDADES JÁ IMPLEMENTADAS:
+════════════════════════════════════════════════════════════════════════════════
+
+✓ Cabeçalho com logo SUS (canto superior esquerdo)
+✓ Menu de navegação: Início, SUS, SUAS (canto superior direito)
+✓ Carrossel com 5 slides e botões de navegação (setas)
+✓ Seção "Você Sabia?" com informações sobre o SUS
+✓ Referências específicas das UBS de Franca, São Paulo
+✓ Seção informativa sobre o SUAS
+✓ Imagens decorativas com efeitos gráficos (emojis como placeholders)
+✓ Seção "Serviços Prestados Pelo SUS" (6 cartões com descrições)
+✓ Seção "Serviços Prestados Pelo SUAS" (6 cartões com descrições)
+✓ Rodapé com "Direitos Reservados FATEC Franca São Paulo 2026"
+✓ Design responsivo (funciona em desktop, tablet e mobile)
+✓ Navegação do carrossel com teclado (setas esquerda/direita)
+✓ Cores temáticas (azul para SUS, verde para SUAS)
+✓ Fontes profissionais (Poppins e Nunito)
+
+════════════════════════════════════════════════════════════════════════════════
+OBSERVAÇÕES IMPORTANTES:
+════════════════════════════════════════════════════════════════════════════════
+
+• Os nomes dos arquivos de imagem podem variar - ajuste o caminho conforme necessário
+• As imagens devem estar em formato web (JPG, PNG)
+• Se usar outro nome de pasta ou arquivo, apenas atualize os caminhos no HTML
+• O carrossel é totalmente responsivo e funciona em todos os dispositivos
+• O JavaScript foi configurado automaticamente para gerenciar a navegação do carrossel
+
+════════════════════════════════════════════════════════════════════════════════

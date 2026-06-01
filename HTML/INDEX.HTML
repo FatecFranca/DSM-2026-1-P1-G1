@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOS Socorro SUS</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="../CSS/STYLE.CSS" rel="stylesheet">
+</head>
+
+<body>
+
+
+  <header class="header" id="header" data-page="inicio">
+    <a href="INDEX.HTML">
+      <img class="header__logo" id="logo-img" src="../logos/logo_sus_sem_fundo.png" alt="SOS Socorro SUS">
+    </a>
+    <nav class="header__nav">
+      <a href="./INDEX.HTML" class="btn-nav btn-nav--inicio">Início</a>
+      <a href="./UBS.HTML" class="btn-nav btn-nav--sus">SUS</a>
+      <a href="./SUAS.HTML" class="btn-nav btn-nav--suas">SUAS</a>
+    </nav>
+
+  </header>
+
+  <div class="page active" id="page-inicio">
+    <div class="main">
+      <!-- TÍTULO PRINCIPAL -->
+      <div class="hero-wrap">
+        <h1 class="hero-title">SOS - SOCORRO SUS</h1>
+        <p class="hero-subtitle">AQUI VOCÊ SE INFORMA SOBRE COMO CUIDAR DA SUA SAÚDE PELO SUS E PELO SUAS</p>
+      </div>
+      <!-- CARROSSEL DE SERVIÇOS -->
+      <section class="carousel-section">
+        <div class="carousel-container">
+          <button class="carousel-btn carousel-btn--prev" id="carouselPrev">❮</button>
+
+          <div class="carousel-wrapper">
+            <div class="carousel-track" id="carouselTrack">
+              <!-- Espaço para 5 imagens de serviços -->
+              <div class="carousel-slide">
+                <img src="../Imagens/1CARROSSELpsicólogoGabriel PucciUBSPainerasSaoDomingos.jpg"
+                  alt="Assistência Psicoterapêutica - Reuniões em Grupo" class="carousel-img">
+                <p class="carousel-label">Psicoterapia</p>
+              </div>
+              <div class="carousel-slide">
+                <img src="../Imagens/2CARROSSELVacinacaoGCN.jpg" alt="Vacinação de rotina e campanhas de imunização"
+                  class="carousel-img">
+                <p class="carousel-label">Vacinação</p>
+              </div>
+              <div class="carousel-slide">
+                <img src="../Imagens/3CARROSSELFarmácia da Unidade Básica de SaúdeUBSAraguaínaSul.png"
+                  alt="Medicação gratuita para a população" class="carousel-img">
+                <p class="carousel-label">Farmácia</p>
+              </div>
+              <div class="carousel-slide">
+                <img src="../Imagens/4CARROSSELatendimentoOdontologicoJornalFranca.jpg"
+                  alt="tratamento dos dentes- Dentista" class="carousel-img">
+                <p class="carousel-label">Odontologia</p>
+              </div>
+              <div class="carousel-slide">
+                <img src="../Imagens/5CARROSSELfisioterapeutas-na-ubs-cidinha-leite.png"
+                  alt="Fisioterapia - atividades fisicas e terapia para reabilitação" class="carousel-img">
+                <p class="carousel-label">Fisioterapia</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-btn carousel-btn--next" id="carouselNext">❯</button>
+        </div>
+      </section>
+
+      <!-- SEÇÃO "VOCÊ SABIA?" - SUS -->
+      <section class="info-section info-section--sus">
+        <div class="info-container">
+          <h2 class="info-title">Informativo: O que é o SUS?</h2>
+          <h3 class="info-subtitle">SUS é Saúde para Todos:</h3>
+          <div class="info-content--zigzag">
+
+            <!-- Item 1: Texto então Imagem -->
+            <div class="info-item info-item--text-first">
+              <div class="info-item-text">
+                <h4 class="info-item-title">O que é o SUS?</h4>
+                <p>
+                  O SUS (Sistema Único de Saúde) é um grande sistema de saúde criado para cuidar da saúde de todos os
+                  brasileiros. Ele oferece atendimento gratuito para todos, sem discriminação. O SUS cuida desde de
+                  coisas simples, como medir sua pressão arterial em uma unidade básica de saúde, até coisas muito
+                  complexas, como transplante de órgãos.
+                </p>
+              </div>
+              <div class="info-item-image">
+                <img src="../Imagens/sus1.jpg" alt="O que é o SUS?">
+              </div>
+            </div>
+
+            <!-- Item 2: Imagem então Texto -->
+            <div class="info-item info-item--image-first">
+              <div class="info-item-image">
+                <img src="../Imagens/sus2.png" alt="Um direito de todos">
+              </div>
+              <div class="info-item-text">
+                <h4 class="info-item-title">Um direito de todos</h4>
+                <p>
+                  Antes do SUS, apenas quem tinha trabalho com registro podia ir ao médico. Agora, desde que você nasce
+                  até o final da vida, você tem direito a receber cuidados de saúde. O SUS trabalha com o objetivo de
+                  prevenir doenças e promover uma vida saudável e com qualidade.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 3: Texto então Imagem -->
+            <div class="info-item info-item--text-first">
+              <div class="info-item-text">
+                <h4 class="info-item-title">Como o SUS funciona</h4>
+                <p>
+                  O SUS é gerenciado junto por três partes: o governo federal (União), os governos dos estados e os
+                  governos das cidades (municípios). Todos trabalham juntos para oferecer saúde de boa qualidade. O
+                  sistema oferece:
+                  <br>• Atendimento básico e simples (em postos e unidades de saúde)
+                  <br>• Atendimento mais complexo (especialistas)
+                  <br>• Emergências e urgências
+                  <br>• Internações em hospitais
+                  <br>• Controle de doenças
+                  <br>• Medicamentos
+                </p>
+              </div>
+              <div class="info-item-image">
+                <img src="../Imagens/sus3.jpg" alt="Como o SUS funciona">
+              </div>
+            </div>
+
+            <!-- Item 4: Imagem então Texto -->
+            <div class="info-item info-item--image-first">
+              <div class="info-item-image">
+                <img src="../Imagens/sus4.png" alt="Seus direitos no SUS">
+              </div>
+              <div class="info-item-text">
+                <h4 class="info-item-title">Seus direitos no SUS</h4>
+                <p>
+                  Todo cidadão tem direito a:
+                  <br>• Ser atendido de forma organizada e sem demora
+                  <br>• Receber tratamento adequado e efetivo
+                  <br>• Ser tratado com educação, respeito e sem discriminação
+                  <br>• Que o sistema de saúde cumpra com seus direitos
+                  <br>• Ser respeitado como pessoa, com seus valores e direitos
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 5: Texto então Imagem -->
+            <div class="info-item info-item--text-first">
+              <div class="info-item-text">
+                <h4 class="info-item-title">Em Franca, São Paulo</h4>
+                <p>
+                  O SUS atua na nossa cidade através das Unidades Básicas de Saúde (UBS) espalhadas por Franca. Nestas
+                  unidades, você pode fazer consultas médicas, atendimento odontológico, tomar vacinas, fazer
+                  fisioterapia, receber apoio psicológico e muitos outros serviços. As UBS são como a porta de entrada
+                  para o sistema de saúde. Ali você faz consultas, faz prevenção de doenças e, quando necessário, é
+                  encaminhado para especialistas.
+                </p>
+              </div>
+              <div class="info-item-image">
+                <img src="../Imagens/sus5.jpeg" alt="Em Franca, São Paulo">
+              </div>
+            </div>
+
+            <!-- Item 6: Imagem -->
+            <div class="info-item info-item--image-first">
+              <div class="info-item-image">
+                <img src="../Imagens/sus6.png" alt="Participação de todos">
+              </div>
+              <div class="info-item-text">
+                <h4 class="info-item-title">Participação de todos</h4>
+                <p>
+                  Todo cidadão pode participar do SUS. Existem conselhos de saúde onde a população pode dar sua opinião,
+                  fazer críticas e sugestões sobre como o sistema funciona. Sua participação é importante para melhorar
+                  a saúde de todos.
+                </p>
+              </div>
+            </div>
+
+            <!-- Referência -->
+            <p style="margin-top: 30px; font-size: 0.9em; color: #666; border-top: 1px solid #ddd; padding-top: 15px;">
+              <strong>Referência:</strong> Este informativo foi adaptado com linguagem simples a partir de informações
+              do site oficial do SUS: <a href="https://www.gov.br/saude/pt-br/sus"
+                target="_blank">https://www.gov.br/saude/pt-br/sus</a>. As informações foram mantidas, mas o texto foi
+              simplificado para melhor compreensão.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO SERVIÇOS PRESTADOS PELO SUS -->
+      <section class="services-section services-section--sus">
+        <div class="services-container">
+          <h2 class="services-title">Alguns Serviços Prestados pelo SUS</h2>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Consultas Médicas.jpg" alt="Consultas Médicas">
+              </div>
+              <h3 class="service-name">Consultas Médicas</h3>
+              <p class="service-desc">Atendimento clínico geral e especializado para diagnóstico e tratamento de
+                doenças.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Odontologia.jpg" alt="Odontologia"></div>
+              <h3 class="service-name">Odontologia</h3>
+              <p class="service-desc">Serviços de prevenção, limpeza, restauração e outros tratamentos dentários.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Vacinação.jpg" alt="Vacinação"></div>
+              <h3 class="service-name">Vacinação</h3>
+              <p class="service-desc">Imunização contra doenças infecciosas conforme o calendário nacional de vacinas.
+              </p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Fisioterapia.jpg" alt="Fisioterapia"></div>
+              <h3 class="service-name">Fisioterapia</h3>
+              <p class="service-desc">Tratamento de reabilitação e recuperação de movimentos e funções do corpo.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Psicoterapia.jpg" alt="Psicoterapia"></div>
+              <h3 class="service-name">Psicoterapia</h3>
+              <p class="service-desc">Acompanhamento psicológico e terapia para bem-estar mental e emocional.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Farmácia.jpg" alt="Farmácia"></div>
+              <h3 class="service-name">Farmácia</h3>
+              <p class="service-desc">Distribuição de medicamentos essenciais e genéricos gratuitamente.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO INFORMATIVA - SUAS -->
+      <section class="info-section info-section--suas">
+        <div class="info-container">
+          <h2 class="info-title">Informativo: O que é o SUAS?</h2>
+          <h3 class="info-subtitle">Proteção e Assistência Social:</h3>
+          <div class="info-content--zigzag">
+
+            <!-- Item 1: Texto então Imagem -->
+            <div class="info-item info-item--text-first">
+              <div class="info-item-text">
+                <h4 class="info-item-title">O que é assistência social?</h4>
+                <p>
+                  Assistência social é um direito de todo cidadão brasileiro. Ela ajuda pessoas que passam por
+                  dificuldades e não conseguem resolver sozinhas. O governo oferece essa ajuda sem exigir nada em troca.
+                  É um direito, não é caridade.
+                </p>
+              </div>
+              <div class="info-item-image">
+                <img src="../Imagens/suas1.png" alt="O que é assistência social?">
+              </div>
+            </div>
+
+            <!-- Item 2: Imagem então Texto -->
+            <div class="info-item info-item--image-first">
+              <div class="info-item-image">
+                <img src="../Imagens/suas2.png" alt="O que é o SUAS?">
+              </div>
+              <div class="info-item-text">
+                <h4 class="info-item-title">O que é o SUAS?</h4>
+                <p>
+                  SUAS significa Sistema Único de Assistência Social. É um grande sistema que organiza toda a ajuda
+                  social no Brasil. Funciona como o SUS, mas para assistência social em vez de saúde. O SUAS tem como
+                  objetivo garantir que ninguém fique desamparado quando passa por dificuldades.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 3: Texto então Imagem -->
+            <div class="info-item info-item--text-first">
+              <div class="info-item-text">
+                <h4 class="info-item-title">Como o SUAS ajuda as pessoas</h4>
+                <p>
+                  O SUAS oferece ajuda em dois tipos de situações:
+                  <br>• <strong>Proteção Básica:</strong> Para evitar que as pessoas caiam em dificuldades. Oferece
+                  programas de renda, atendimento familiar, educação e outras ajudas.
+                  <br>• <strong>Proteção Especial:</strong> Para pessoas que já estão em situação difícil, como quem
+                  sofre violência, abandono, ou problemas com drogas.
+                </p>
+              </div>
+              <div class="info-item-image">
+                <img src="../Imagens/suas3.png" alt="Como o SUAS ajuda as pessoas">
+              </div>
+            </div>
+
+            <!-- Item 4: Imagem então Texto -->
+            <div class="info-item info-item--image-first">
+              <div class="info-item-image">
+                <img src="../Imagens/suas4.png" alt="Quem gerencia o SUAS?">
+              </div>
+              <div class="info-item-text">
+                <h4 class="info-item-title">Quem gerencia o SUAS?</h4>
+                <p>
+                  O SUAS é gerenciado junto por três partes: o governo federal, os governos dos estados e os governos
+                  das cidades (municípios). Eles trabalham juntos para oferecer assistência com qualidade. Também tem
+                  conselhos para controlar o sistema e garantir que funciona bem.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 5: Texto então Imagem -->
+            <div class="info-item info-item--text-first">
+              <div class="info-item-text">
+                <h4 class="info-item-title">Em Franca, São Paulo</h4>
+                <p>
+                  Em Franca, o SUAS oferece assistência através de centros especializados. Ali você encontra
+                  profissionais que podem ajudar com orientação familiar, programas de renda, proteção contra violência,
+                  ajuda para moradia e muitas outras coisas. Se você está passando por dificuldades, pode procurar o
+                  SUAS de Franca.
+                </p>
+              </div>
+              <div class="info-item-image">
+                <img src="../Imagens/suas8.jpeg" alt="Em Franca, São Paulo">
+              </div>
+            </div>
+
+            <!-- Item 6: Imagem então Texto -->
+            <div class="info-item info-item--image-first">
+              <div class="info-item-image">
+                <img src="../Imagens/suas6.png" alt="O que o SUAS oferece">
+              </div>
+              <div class="info-item-text">
+                <h4 class="info-item-title">O que o SUAS oferece</h4>
+                <p>
+                  • Ajuda financeira para famílias de baixa renda
+                  <br>• Orientação e apoio para famílias
+                  <br>• Proteção para pessoas em risco ou que sofreram violência
+                  <br>• Ajuda com moradia e habitação
+                  <br>• Programas de inclusão social e educação
+                  <br>• Proteção especial para crianças e adolescentes
+                  <br>• Trabalha junto com outras políticas (saúde, educação, etc.)
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 7: Texto então Imagem -->
+            <div class="info-item info-item--text-first">
+              <div class="info-item-text">
+                <h4 class="info-item-title">Participação de todos</h4>
+                <p>
+                  Assim como o SUS, o SUAS também permite que a população participe. Há conselhos onde cidadãos podem
+                  dar opiniões, fazer críticas e sugestões sobre como o sistema funciona.
+                </p>
+              </div>
+              <div class="info-item-image">
+                <img src="../Imagens/suas7.png" alt="Participação de todos">
+              </div>
+            </div>
+
+            <!-- Referência -->
+            <p style="margin-top: 30px; font-size: 0.9em; color: #666; border-top: 1px solid #ddd; padding-top: 15px;">
+              <strong>Referência:</strong> Este informativo foi adaptado com linguagem simples a partir de informações
+              do site oficial do SUAS: <a href="https://www.gov.br/mds/pt-br/acoes-e-programas/suas"
+                target="_blank">https://www.gov.br/mds/pt-br/acoes-e-programas/suas</a>. As informações foram mantidas,
+              mas o texto foi simplificado para melhor compreensão.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO SERVIÇOS PRESTADOS PELO SUAS -->
+      <section class="services-section services-section--suas">
+        <div class="services-container">
+          <h2 class="services-title">Alguns Serviços Prestados pelo SUAS</h2>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Atendimento Familiar.jpg"
+                  alt="Atendimento Familiar"></div>
+              <h3 class="service-name">Atendimento Familiar</h3>
+              <p class="service-desc">Apoio e orientação para famílias em situação de vulnerabilidade social.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Programas de Transferência de Renda.jpg"
+                  alt="Programas de Transferência de Renda"></div>
+              <h3 class="service-name">Programas de Transferência de Renda</h3>
+              <p class="service-desc">Assistência financeira para famílias de baixa renda.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Auxílio Habitacional.jpg"
+                  alt="Auxílio Habitacional"></div>
+              <h3 class="service-name">Auxílio Habitacional</h3>
+              <p class="service-desc">Orientação e apoio para questões relacionadas a moradia e habitação.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Inclusão Social e Educação.jpg"
+                  alt="Inclusão Social e Educação"></div>
+              <h3 class="service-name">Inclusão Social e Educação</h3>
+              <p class="service-desc">Programas de inclusão social e acesso à educação para populações vulneráveis.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Proteção Social.jpg" alt="Proteção Social"></div>
+              <h3 class="service-name">Proteção Social</h3>
+              <p class="service-desc">Proteção e acompanhamento de pessoas em risco social e violência.</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="../IconesGráficos/Serviços para Crianças e Adolescentes.jpg"
+                  alt="Serviços para Crianças e Adolescentes"></div>
+              <h3 class="service-name">Serviços para Crianças e Adolescentes</h3>
+              <p class="service-desc">Acompanhamento especializado para crianças e adolescentes em situação vulnerável.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <p class="footer-text">Direitos Reservados FATEC Franca São Paulo 2026</p>
+  </footer>
+
+  <script src="../JS/script.js"></script>
+
+</body>
+
+</html>
